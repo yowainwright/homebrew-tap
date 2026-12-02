@@ -6,7 +6,7 @@
   "desc": "Check JavaScript files against a requested ECMAScript version",
   "homepage": "https://github.com/yowainwright/es-check",
   "license": "MIT",
-  "version": "9.6.4",
+  "version": "9.9.1",
   "asset_prefix": "es-check",
   "managed": false,
   "readme": true
