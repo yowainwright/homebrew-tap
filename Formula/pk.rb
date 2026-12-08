@@ -8,25 +8,25 @@ class Pk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/yowainwright/pk/releases/download/v0.3.2/pk-darwin-arm64"
-      sha256 "f7b9add33f93ece279780a7ef9d30cbcd3c864c5ae71285d3e6b098af4cbc6c0"
+      url "https://github.com/yowainwright/pk/releases/download/v0.3.3/pk-darwin-arm64"
+      sha256 "4c6a78883728b802c712ed0115db2de1d05dd492aaf03908870a82a7d11aa7aa"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/pk/releases/download/v0.3.2/pk-darwin-amd64"
-      sha256 "0c758eb93f84f2d9d343a15f6ceb087ebdabacda6ff7435a70ffee84a96c251e"
+      url "https://github.com/yowainwright/pk/releases/download/v0.3.3/pk-darwin-amd64"
+      sha256 "3cf297eaa5d572e7ca5e05b868ddaf36527e1e357539d2898d2ea5cc393c8d07"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yowainwright/pk/releases/download/v0.3.2/pk-linux-arm64"
-      sha256 "76ee3c3cacdf2c86bb96ea7325bbd145722c8c6ee393ff21b80e7d3887b0e65a"
+      url "https://github.com/yowainwright/pk/releases/download/v0.3.3/pk-linux-arm64"
+      sha256 "c98a4df946abf88550c535cfff6ebf196e0718e41777c7339c3b2848eb9a7b51"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/pk/releases/download/v0.3.2/pk-linux-amd64"
-      sha256 "39e8ddfbd5701d7e585016ba9f67673957bc5ba9841a9b69a578059925239569"
+      url "https://github.com/yowainwright/pk/releases/download/v0.3.3/pk-linux-amd64"
+      sha256 "4d3c7f66fc97b40eb39edd00b74e3cfc5c2e75b6cf776d763f44dd7112eda0f2"
     end
   end
 
