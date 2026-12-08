@@ -8,25 +8,25 @@ class Pastoralist < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/yowainwright/pastoralist/releases/download/v1.14.3/pastoralist-darwin-arm64"
-      sha256 "668629d98d0c0505d1c13b5fe161b08d99efef12f68850e3cfd60842254fa82b"
+      url "https://github.com/yowainwright/pastoralist/releases/download/v1.15.0/pastoralist-darwin-arm64"
+      sha256 "0872c9a385fafe962a591c100c9675d4bfad18d3d6eea95bf1361b61c9897c72"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/pastoralist/releases/download/v1.14.3/pastoralist-darwin-amd64"
-      sha256 "31f964fb8d68b11815049122188dcb013328de12080aca8b64526dc71fd2db22"
+      url "https://github.com/yowainwright/pastoralist/releases/download/v1.15.0/pastoralist-darwin-amd64"
+      sha256 "0671f8e6f409b1bc67215ab8bf83074291a013574ccf680146595dcd1f419be7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yowainwright/pastoralist/releases/download/v1.14.3/pastoralist-linux-arm64"
-      sha256 "19763cf4d2f917dfa91522eeb867caf70547d84a91bafc4b4d626c29e48a88d0"
+      url "https://github.com/yowainwright/pastoralist/releases/download/v1.15.0/pastoralist-linux-arm64"
+      sha256 "9fcff5ff8d4873d59b0444ea64490664a30e3b4f54ed4eb050409f54b9023ca3"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/pastoralist/releases/download/v1.14.3/pastoralist-linux-amd64"
-      sha256 "f357aeba7dda86dccc68e91c2cb4f83986daa83016ecce43189c944a2109b4df"
+      url "https://github.com/yowainwright/pastoralist/releases/download/v1.15.0/pastoralist-linux-amd64"
+      sha256 "22fdea2e333612ef92a0966f31d51fa12e7c9a47b36dc578e8010380335432e6"
     end
   end
 
