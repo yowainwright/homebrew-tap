@@ -5,12 +5,12 @@ class Diu < Formula
   desc "Track package-manager and global CLI usage"
   homepage "https://github.com/yowainwright/diu"
   url on_arch_conditional(
-    arm:   "https://github.com/yowainwright/diu/releases/download/v0.5.3/diu_0.5.3_darwin_arm64.tar.gz",
-    intel: "https://github.com/yowainwright/diu/releases/download/v0.5.3/diu_0.5.3_darwin_amd64.tar.gz",
+    arm:   "https://github.com/yowainwright/diu/releases/download/v0.5.4/diu_0.5.4_darwin_arm64.tar.gz",
+    intel: "https://github.com/yowainwright/diu/releases/download/v0.5.4/diu_0.5.4_darwin_amd64.tar.gz",
   )
   sha256 on_arch_conditional(
-    arm:   "13fca5efdec322326730d21004f071991273d9f9a8536edaa50e536831615477",
-    intel: "056d3a132c242d05583fcae1d1b61c82bb1a4836fe488c2839fb87240523b9a5",
+    arm:   "b295224a41d3696d844ee3eb7e1dc440136cea053c4240293dc61621094825ae",
+    intel: "8a56e2a00cfe748dbcc36659e0d6a6c733563f89121a11b171c53fec94ec5e10",
   )
   license "MIT"
 
