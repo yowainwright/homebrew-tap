@@ -8,25 +8,25 @@ class Codependence < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/yowainwright/codependence/releases/download/v1.1.2/codependence-darwin-arm64"
-      sha256 "7cc82520452d8b0b28d22d0fea528de556430b384896b08d3a6bb06e9796d2a1"
+      url "https://github.com/yowainwright/codependence/releases/download/v1.2.0/codependence-darwin-arm64"
+      sha256 "4ebb16916587a6c8c196deefa6f4a5bfeb91c9107d9765bce7d5794bffac07a7"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/codependence/releases/download/v1.1.2/codependence-darwin-amd64"
-      sha256 "ed5520bcc39d2ed003e87c34349e0d231f47235dbefb9cb4c4e6683a0f860582"
+      url "https://github.com/yowainwright/codependence/releases/download/v1.2.0/codependence-darwin-amd64"
+      sha256 "f331d405a16e98ad310a19d57a012cd0a345128356974bd1ff63288869ab430e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yowainwright/codependence/releases/download/v1.1.2/codependence-linux-arm64"
-      sha256 "ff6be031873ee2bf8eb94a3199f7fdb625e21543e61932ce3da981b3bc7b759e"
+      url "https://github.com/yowainwright/codependence/releases/download/v1.2.0/codependence-linux-arm64"
+      sha256 "e4c1cebc19831e02f67575332fda66b3e0c379253761043f0e02dc9b3c481751"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/codependence/releases/download/v1.1.2/codependence-linux-amd64"
-      sha256 "c68b155aadb75e3582d1d5660aecc1c574dfdf3c64d8d9205bdf60a50637d700"
+      url "https://github.com/yowainwright/codependence/releases/download/v1.2.0/codependence-linux-amd64"
+      sha256 "982f8e61ce6e39d867df8b45b3290a842ba6843c3fa5986afea70ef8b96571c4"
     end
   end
 
