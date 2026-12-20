@@ -36,7 +36,8 @@ jobs:
       - name: Verify tap access
         run: |
           test -n "$GH_TOKEN"
-          gh api repos/yowainwright/homebrew-tap --jq '.permissions.push' | grep -qx true
+          can_push=$(gh api repos/yowainwright/homebrew-tap --jq '.permissions.push')
+          test "$can_push" = true
 
       - name: Checkout Homebrew tap
         if: ${{ !inputs.preflight_only }}
