@@ -8,25 +8,25 @@ class Pre < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/yowainwright/pre/releases/download/v0.6.11/pre-darwin-arm64"
-      sha256 "1fb05c5fbe7c77206d14a303de705a8895ee6e3e4362607cc0d5166a39a22bce"
+      url "https://github.com/yowainwright/pre/releases/download/v0.6.12/pre-darwin-arm64"
+      sha256 "fdd98f757a092a1ed2d7107dab2a9147010cef0efc0ae22c391fc75299f4664f"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/pre/releases/download/v0.6.11/pre-darwin-amd64"
-      sha256 "750a5224acba14c90bf1b95852ca79c295e9d55aaf74e0f762946e00dd398b4a"
+      url "https://github.com/yowainwright/pre/releases/download/v0.6.12/pre-darwin-amd64"
+      sha256 "c58e746530800800257e5bae59922ca572913eda2dc38a1dfc2066b5876759d7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yowainwright/pre/releases/download/v0.6.11/pre-linux-arm64"
-      sha256 "77fc3db888cc20cb7158c4750bb74f8665166afbfa783b40ac5f1d66e5528e04"
+      url "https://github.com/yowainwright/pre/releases/download/v0.6.12/pre-linux-arm64"
+      sha256 "a270690989db17374f80df7202177040cbb08d91f4b2365919ab37281e5d831d"
     end
 
     on_intel do
-      url "https://github.com/yowainwright/pre/releases/download/v0.6.11/pre-linux-amd64"
-      sha256 "1fc48c76ba55a422ea855b4d4acb7c676e43a3d3d1cd30361099931a875b967a"
+      url "https://github.com/yowainwright/pre/releases/download/v0.6.12/pre-linux-amd64"
+      sha256 "257407804a0b4ff50d2af440710a3943eebce7c85ce57e4e2fb8e6466e24dddc"
     end
   end
 
