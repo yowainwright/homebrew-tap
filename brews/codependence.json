@@ -6,7 +6,7 @@
   "desc": "Enforce dependency version policy across projects, workspaces, and CI",
   "homepage": "https://jeffry.in/codependence/",
   "license": "MIT",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "asset_prefix": "codependence",
   "managed": true,
   "readme": true,
