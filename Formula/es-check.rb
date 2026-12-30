@@ -1,8 +1,8 @@
 class EsCheck < Formula
   desc "Check JavaScript files against a requested ECMAScript version"
   homepage "https://github.com/yowainwright/es-check"
-  url "https://registry.npmjs.org/es-check/-/es-check-9.9.2.tgz"
-  sha256 "920b8dd62926ccc829bb0bde46b904920662a78fa08878f2354daf09d94adc0a"
+  url "https://registry.npmjs.org/es-check/-/es-check-9.10.0.tgz"
+  sha256 "57810a49cd1b55c903b4bd916e6b284b347132038886c2d004c8132b9124da5f"
   license "MIT"
 
   depends_on "node"
